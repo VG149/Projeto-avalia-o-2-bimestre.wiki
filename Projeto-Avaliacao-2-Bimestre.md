@@ -1,1 +1,4 @@
+Fonte: [lipsum](https://www.lipsum.com/)
+![image](https://github.com/VG149/Projeto-avalia-o-2-bimestre/assets/92550652/23566c41-c804-48d6-b304-da67b395f18f)
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum iaculis magna auctor, sodales neque maximus, eleifend enim. Aenean maximus, orci at lacinia lobortis, elit magna placerat urna, eu efficitur tellus purus ut quam. In euismod non metus quis feugiat. Sed pretium maximus sagittis. Vivamus eleifend ligula vehicula, vestibulum turpis non, bibendum justo. Praesent pellentesque lacus a aliquam cursus. Duis bibendum, tortor eget facilisis pulvinar, diam urna luctus purus, ut tincidunt quam tortor at dui. Etiam finibus nibh tortor, et fermentum nunc commodo in. Donec iaculis ex nec vulputate aliquam. Maecenas nec lacus aliquam, euismod libero a, molestie ante. Donec malesuada commodo ante vel maximus.
